@@ -17,6 +17,7 @@
             <tr>
                 <th>ts</th>
                 <th>n</th>
+                <th>group</th>
             </tr>
             <xsl:for-each select="tbl[1]/row">
                 <tr>
@@ -27,6 +28,9 @@
                     </td>
                     <td>
                         <xsl:value-of select="@n"/>
+                    </td>
+                    <td style="text-align:left;">
+                        <xsl:value-of select="@grp"/>
                     </td>
                 </tr>
             </xsl:for-each>

@@ -38,6 +38,9 @@
                 <th>mc_w0</th>
                 <th>mc_w1</th>
                 <th>prm_desc</th>
+                
+                <th>ts_max</th>
+                <th>ts_min</th>
             </tr>
             <xsl:apply-templates select="tbl[2]/row"/>
         </table>
@@ -108,6 +111,12 @@
             </td>
             <td>
                 <xsl:value-of select="@prm_desc"/>
+            </td>
+            <td>
+                <xsl:value-of select="@ts_max"/>
+            </td>
+            <td>
+                <xsl:value-of select="@ts_min"/>
             </td>
 
         </tr>

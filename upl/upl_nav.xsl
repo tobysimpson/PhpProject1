@@ -56,12 +56,12 @@
                     </form>
                 </td>
             </tr>
-            <tr>
+<!--            <tr>
                 <th>raw1</th>
                 <td>
                     <p>De-normalised data as per the storage format.</p>
                     <p>Please submit *.csv files</p>
-                    <!--<p>No headers please, just values</p>-->
+                    <p>No headers please, just values</p>
                     <p>Scientific format with many decimals will preserve numerical precision</p>
         
                     <table class="table1">
@@ -88,7 +88,7 @@
                     </form>
                     
                 </td>
-            </tr>
+            </tr>-->
             <tr>
                 <th>prem1</th>
                 <td>

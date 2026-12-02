@@ -130,7 +130,6 @@ function upl_prem1() {
 
     $sql1 = "TRUNCATE TABLE db2.in_prem1";
     $sql2 = "LOAD DATA INFILE '" . $name2 . "' IGNORE INTO TABLE db2.in_prem1 FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '\"' (sector,variable,year,region,model,scenario,impact,location,value,unit);";
-    //LINES TERMINATED BY '\r\n'
     $sql3 = "CALL db2.sp_ins_prem1()";
 
     try {
@@ -524,4 +523,27 @@ function upl_mc1() {
     unlink($name2);
 
     header("Location: mc.php?mth=prm&mc_id=3");
+}
+
+
+
+//mcda prm
+function upl_wld1() {
+    $db = new cls_db();
+    
+//    $sql1 = "TRUNCATE TABLE db1.wld_evt";
+    $sql2 = "LOAD DATA INFILE '/var/lib/mysql-files/res_srv.csv' IGNORE INTO TABLE db1.wld_evt FIELDS TERMINATED BY ',' LINES TERMINATED BY '\r\n'  IGNORE 1 LINES  (res_id, yr, prm_id, tj);";
+
+    try {
+//        $db->conn->query($sql1);
+        $db->conn->query($sql2);
+        echo time() . PHP_EOL;
+    } catch (Exception $e) {
+        echo $e->getMessage() . PHP_EOL;
+    }
+
+    echo time();
+    
+    
+    //header("Location: item.php?mth=lst");
 }
