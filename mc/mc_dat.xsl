@@ -19,7 +19,7 @@
         
         <table class="table1">
             <tr>
-                <th>all data</th>
+                <th>rpt3</th>
                 <td>
                     <a href="mc.php?mth=rpt3_htm&amp;mc_id={$mc/@mc_id}">htm</a>
                 </td>
@@ -31,6 +31,21 @@
                 </td>
                 <td>
                     <a href="mc.php?mth=xls2&amp;mc_id={$mc/@mc_id}">xls2</a>
+                </td>
+            </tr>
+              <tr>
+                <th>rpt4</th>
+                <td>
+                    <a href="mc.php?mth=rpt4_htm&amp;mc_id={$mc/@mc_id}">htm</a>
+                </td>
+                <td>
+                    <a href="mc.php?mth=rpt4_csv&amp;mc_id={$mc/@mc_id}">csv</a>
+                </td>
+                <td>
+                    
+                </td>
+                <td>
+                    
                 </td>
             </tr>
         </table>

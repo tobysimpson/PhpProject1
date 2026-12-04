@@ -15,7 +15,7 @@
         <xsl:text>&#xD;&#xA;</xsl:text>
 
  
-        <xsl:for-each select="tbl[5]/row">
+        <xsl:for-each select="tbl[6]/row">
             <xsl:value-of select="@mc_id"/>
             <xsl:text>,</xsl:text>
             <xsl:value-of select="@prm_id"/>
