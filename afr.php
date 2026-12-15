@@ -47,5 +47,5 @@ function afr_cal2() {
 function afr_upd() {
     $db = new cls_db();
     $db->conn->multi_query("CALL sp_afr_upd();");
-    header("Location: https://toby.euler.usi.ch/prm.php?mth=brw&prm_id=32499");
+    header("Location: https://toby.euler.usi.ch/upl.php?mth=hst");
 }

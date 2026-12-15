@@ -187,6 +187,38 @@
                     <a href="afr.php?mth=upd">afr_upd</a>
                 </td>
             </tr>
+            
+            
+            <tr>
+                <th style="text-align:left">des</th>
+            </tr>
+            <tr>
+                <td>
+                    <a href="des.php?mth=prm">des_prm</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="des.php?mth=cal1">des_cal1</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="des.php?mth=cal2">des_cal2</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="des.php?mth=cal3">des_cal3</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="des.php?mth=upd">des_upd</a>
+                </td>
+            </tr>
+            
+            
             <tr>
                 <th style="text-align:left">compare</th>
             </tr>
