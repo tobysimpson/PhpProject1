@@ -21,6 +21,7 @@
                 <th>yr</th>
                 <th>scn_id</th>
                 <th>scn_code</th>
+                <th>s</th>
                 <th>u</th>
             </tr>
             <xsl:apply-templates select="tbl[1]/row"/>
@@ -47,7 +48,9 @@
             <td>
                 <xsl:value-of select="@scn_code"/>
             </td>
-            
+            <td style="text-align:right;">
+                <xsl:value-of select="@s"/>
+            </td>
             <td style="text-align:right;">
                 <xsl:value-of select="@u"/>
             </td>
